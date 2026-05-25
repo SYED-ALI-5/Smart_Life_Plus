@@ -1,0 +1,632 @@
+[
+  {
+    "date": "2026-03-18",
+    "steps": 6496,
+    "sleep": 9.7,
+    "calories": 2135.0,
+    "mood": 1
+  },
+  {
+    "date": "2026-03-19",
+    "steps": 11565,
+    "sleep": 4.4,
+    "calories": 2799.0,
+    "mood": 10
+  },
+  {
+    "date": "2026-03-20",
+    "steps": 12253,
+    "sleep": 4.5,
+    "calories": 3151.0,
+    "mood": 8
+  },
+  {
+    "date": "2026-03-21",
+    "steps": 13641,
+    "sleep": 8.9,
+    "calories": 3481.0,
+    "mood": 2
+  },
+  {
+    "date": "2026-03-22",
+    "steps": 4614,
+    "sleep": 5.7,
+    "calories": 1727.0,
+    "mood": 2
+  },
+  {
+    "date": "2026-03-23",
+    "steps": 14971,
+    "sleep": 7.4,
+    "calories": 1987.0,
+    "mood": 3
+  },
+  {
+    "date": "2026-03-24",
+    "steps": 13325,
+    "sleep": 9.8,
+    "calories": 2834.0,
+    "mood": 1
+  },
+  {
+    "date": "2026-03-25",
+    "steps": 5378,
+    "sleep": 8.8,
+    "calories": 3137.0,
+    "mood": 4
+  },
+  {
+    "date": "2026-03-26",
+    "steps": 7287,
+    "sleep": 4.7,
+    "calories": 2072.0,
+    "mood": 9
+  },
+  {
+    "date": "2026-03-27",
+    "steps": 5455,
+    "sleep": 8.7,
+    "calories": 1982.0,
+    "mood": 6
+  },
+  {
+    "date": "2026-03-28",
+    "steps": 5186,
+    "sleep": 10.0,
+    "calories": 3447.0,
+    "mood": 3
+  },
+  {
+    "date": "2026-03-29",
+    "steps": 7327,
+    "sleep": 7.7,
+    "calories": 2105.0,
+    "mood": 8
+  },
+  {
+    "date": "2026-03-30",
+    "steps": 9604,
+    "sleep": 4.6,
+    "calories": 2605.0,
+    "mood": 6
+  },
+  {
+    "date": "2026-03-31",
+    "steps": 10395,
+    "sleep": 6.0,
+    "calories": 1724.0,
+    "mood": 7
+  },
+  {
+    "date": "2026-04-01",
+    "steps": 13597,
+    "sleep": 7.0,
+    "calories": 3195.0,
+    "mood": 6
+  },
+  {
+    "date": "2026-04-02",
+    "steps": 9853,
+    "sleep": 6.6,
+    "calories": 2248.0,
+    "mood": 4
+  },
+  {
+    "date": "2026-04-03",
+    "steps": 10042,
+    "sleep": 7.0,
+    "calories": 1529.0,
+    "mood": 9
+  },
+  {
+    "date": "2026-04-04",
+    "steps": 5726,
+    "sleep": 7.1,
+    "calories": 3418.0,
+    "mood": 9
+  },
+  {
+    "date": "2026-04-05",
+    "steps": 8049,
+    "sleep": 8.3,
+    "calories": 2362.0,
+    "mood": 2
+  },
+  {
+    "date": "2026-04-06",
+    "steps": 8803,
+    "sleep": 7.1,
+    "calories": 2136.0,
+    "mood": 3
+  },
+  {
+    "date": "2026-04-07",
+    "steps": 11425,
+    "sleep": 6.2,
+    "calories": 3236.0,
+    "mood": 5
+  },
+  {
+    "date": "2026-04-08",
+    "steps": 10041,
+    "sleep": 7.1,
+    "calories": 1738.0,
+    "mood": 4
+  },
+  {
+    "date": "2026-04-09",
+    "steps": 12554,
+    "sleep": 9.4,
+    "calories": 1747.0,
+    "mood": 4
+  },
+  {
+    "date": "2026-04-10",
+    "steps": 10196,
+    "sleep": 9.0,
+    "calories": 1819.0,
+    "mood": 3
+  },
+  {
+    "date": "2026-04-11",
+    "steps": 14076,
+    "sleep": 4.0,
+    "calories": 1828.0,
+    "mood": 5
+  },
+  {
+    "date": "2026-04-12",
+    "steps": 11963,
+    "sleep": 6.5,
+    "calories": 2337.0,
+    "mood": 3
+  },
+  {
+    "date": "2026-04-13",
+    "steps": 12669,
+    "sleep": 8.1,
+    "calories": 1570.0,
+    "mood": 9
+  },
+  {
+    "date": "2026-04-14",
+    "steps": 3635,
+    "sleep": 6.7,
+    "calories": 3042.0,
+    "mood": 5
+  },
+  {
+    "date": "2026-04-15",
+    "steps": 7965,
+    "sleep": 9.4,
+    "calories": 3049.0,
+    "mood": 9
+  },
+  {
+    "date": "2026-04-16",
+    "steps": 10798,
+    "sleep": 6.9,
+    "calories": 2561.0,
+    "mood": 3
+  },
+  {
+    "date": "2026-03-18",
+    "steps": 14494,
+    "sleep": 5.1,
+    "calories": 3339.0,
+    "mood": 3
+  },
+  {
+    "date": "2026-03-19",
+    "steps": 8215,
+    "sleep": 7.1,
+    "calories": 3429.0,
+    "mood": 7
+  },
+  {
+    "date": "2026-03-20",
+    "steps": 9743,
+    "sleep": 5.3,
+    "calories": 2992.0,
+    "mood": 6
+  },
+  {
+    "date": "2026-03-21",
+    "steps": 8756,
+    "sleep": 9.0,
+    "calories": 1788.0,
+    "mood": 10
+  },
+  {
+    "date": "2026-03-22",
+    "steps": 14313,
+    "sleep": 6.0,
+    "calories": 3381.0,
+    "mood": 10
+  },
+  {
+    "date": "2026-03-23",
+    "steps": 14466,
+    "sleep": 8.3,
+    "calories": 1736.0,
+    "mood": 4
+  },
+  {
+    "date": "2026-03-24",
+    "steps": 11308,
+    "sleep": 5.7,
+    "calories": 3483.0,
+    "mood": 2
+  },
+  {
+    "date": "2026-03-25",
+    "steps": 8037,
+    "sleep": 8.1,
+    "calories": 2729.0,
+    "mood": 5
+  },
+  {
+    "date": "2026-03-26",
+    "steps": 5662,
+    "sleep": 8.3,
+    "calories": 2686.0,
+    "mood": 10
+  },
+  {
+    "date": "2026-03-27",
+    "steps": 7762,
+    "sleep": 8.9,
+    "calories": 3152.0,
+    "mood": 3
+  },
+  {
+    "date": "2026-03-28",
+    "steps": 10972,
+    "sleep": 4.7,
+    "calories": 2982.0,
+    "mood": 1
+  },
+  {
+    "date": "2026-03-29",
+    "steps": 6217,
+    "sleep": 5.5,
+    "calories": 1654.0,
+    "mood": 2
+  },
+  {
+    "date": "2026-03-30",
+    "steps": 5327,
+    "sleep": 6.9,
+    "calories": 3043.0,
+    "mood": 4
+  },
+  {
+    "date": "2026-03-31",
+    "steps": 10679,
+    "sleep": 5.5,
+    "calories": 2855.0,
+    "mood": 5
+  },
+  {
+    "date": "2026-04-01",
+    "steps": 3444,
+    "sleep": 6.5,
+    "calories": 1574.0,
+    "mood": 2
+  },
+  {
+    "date": "2026-04-02",
+    "steps": 5719,
+    "sleep": 6.8,
+    "calories": 2458.0,
+    "mood": 4
+  },
+  {
+    "date": "2026-04-03",
+    "steps": 4406,
+    "sleep": 9.2,
+    "calories": 1910.0,
+    "mood": 3
+  },
+  {
+    "date": "2026-04-04",
+    "steps": 7590,
+    "sleep": 6.9,
+    "calories": 2763.0,
+    "mood": 2
+  },
+  {
+    "date": "2026-04-05",
+    "steps": 6277,
+    "sleep": 4.5,
+    "calories": 3439.0,
+    "mood": 10
+  },
+  {
+    "date": "2026-04-06",
+    "steps": 8528,
+    "sleep": 8.9,
+    "calories": 3398.0,
+    "mood": 3
+  },
+  {
+    "date": "2026-04-07",
+    "steps": 14871,
+    "sleep": 9.6,
+    "calories": 2623.0,
+    "mood": 9
+  },
+  {
+    "date": "2026-04-08",
+    "steps": 8792,
+    "sleep": 9.8,
+    "calories": 3387.0,
+    "mood": 2
+  },
+  {
+    "date": "2026-04-09",
+    "steps": 10771,
+    "sleep": 8.3,
+    "calories": 2055.0,
+    "mood": 8
+  },
+  {
+    "date": "2026-04-10",
+    "steps": 11281,
+    "sleep": 6.0,
+    "calories": 2401.0,
+    "mood": 7
+  },
+  {
+    "date": "2026-04-11",
+    "steps": 3809,
+    "sleep": 4.9,
+    "calories": 1701.0,
+    "mood": 2
+  },
+  {
+    "date": "2026-04-12",
+    "steps": 7328,
+    "sleep": 9.0,
+    "calories": 1765.0,
+    "mood": 7
+  },
+  {
+    "date": "2026-04-13",
+    "steps": 6910,
+    "sleep": 7.8,
+    "calories": 2531.0,
+    "mood": 8
+  },
+  {
+    "date": "2026-04-14",
+    "steps": 14207,
+    "sleep": 6.4,
+    "calories": 3394.0,
+    "mood": 2
+  },
+  {
+    "date": "2026-04-15",
+    "steps": 9178,
+    "sleep": 5.4,
+    "calories": 2124.0,
+    "mood": 4
+  },
+  {
+    "date": "2026-04-16",
+    "steps": 6920,
+    "sleep": 5.4,
+    "calories": 2950.0,
+    "mood": 7
+  },
+  {
+    "date": "2026-03-18",
+    "steps": 8707,
+    "sleep": 4.3,
+    "calories": 2470.0,
+    "mood": 7
+  },
+  {
+    "date": "2026-03-19",
+    "steps": 13355,
+    "sleep": 7.3,
+    "calories": 2778.0,
+    "mood": 3
+  },
+  {
+    "date": "2026-03-20",
+    "steps": 7695,
+    "sleep": 7.6,
+    "calories": 1632.0,
+    "mood": 3
+  },
+  {
+    "date": "2026-03-21",
+    "steps": 5843,
+    "sleep": 9.5,
+    "calories": 3002.0,
+    "mood": 4
+  },
+  {
+    "date": "2026-03-22",
+    "steps": 9315,
+    "sleep": 6.8,
+    "calories": 2098.0,
+    "mood": 5
+  },
+  {
+    "date": "2026-03-23",
+    "steps": 8537,
+    "sleep": 9.8,
+    "calories": 3050.0,
+    "mood": 9
+  },
+  {
+    "date": "2026-03-24",
+    "steps": 6857,
+    "sleep": 8.4,
+    "calories": 2036.0,
+    "mood": 4
+  },
+  {
+    "date": "2026-03-25",
+    "steps": 7303,
+    "sleep": 4.6,
+    "calories": 3101.0,
+    "mood": 5
+  },
+  {
+    "date": "2026-03-26",
+    "steps": 7277,
+    "sleep": 5.2,
+    "calories": 2599.0,
+    "mood": 6
+  },
+  {
+    "date": "2026-03-27",
+    "steps": 7584,
+    "sleep": 9.2,
+    "calories": 1699.0,
+    "mood": 8
+  },
+  {
+    "date": "2026-03-28",
+    "steps": 14920,
+    "sleep": 5.6,
+    "calories": 3213.0,
+    "mood": 4
+  },
+  {
+    "date": "2026-03-29",
+    "steps": 4466,
+    "sleep": 6.2,
+    "calories": 3127.0,
+    "mood": 4
+  },
+  {
+    "date": "2026-03-30",
+    "steps": 6943,
+    "sleep": 7.0,
+    "calories": 2783.0,
+    "mood": 1
+  },
+  {
+    "date": "2026-03-31",
+    "steps": 7093,
+    "sleep": 4.3,
+    "calories": 2654.0,
+    "mood": 8
+  },
+  {
+    "date": "2026-04-01",
+    "steps": 9262,
+    "sleep": 7.5,
+    "calories": 3181.0,
+    "mood": 10
+  },
+  {
+    "date": "2026-04-02",
+    "steps": 10779,
+    "sleep": 4.1,
+    "calories": 2746.0,
+    "mood": 10
+  },
+  {
+    "date": "2026-04-03",
+    "steps": 6011,
+    "sleep": 6.4,
+    "calories": 3350.0,
+    "mood": 10
+  },
+  {
+    "date": "2026-04-04",
+    "steps": 10508,
+    "sleep": 9.3,
+    "calories": 1833.0,
+    "mood": 6
+  },
+  {
+    "date": "2026-04-05",
+    "steps": 10922,
+    "sleep": 8.7,
+    "calories": 2072.0,
+    "mood": 8
+  },
+  {
+    "date": "2026-04-06",
+    "steps": 12081,
+    "sleep": 8.9,
+    "calories": 2872.0,
+    "mood": 6
+  },
+  {
+    "date": "2026-04-07",
+    "steps": 4332,
+    "sleep": 7.2,
+    "calories": 2280.0,
+    "mood": 4
+  },
+  {
+    "date": "2026-04-08",
+    "steps": 13879,
+    "sleep": 8.4,
+    "calories": 1647.0,
+    "mood": 2
+  },
+  {
+    "date": "2026-04-09",
+    "steps": 9381,
+    "sleep": 4.4,
+    "calories": 3276.0,
+    "mood": 6
+  },
+  {
+    "date": "2026-04-10",
+    "steps": 14955,
+    "sleep": 5.7,
+    "calories": 2610.0,
+    "mood": 10
+  },
+  {
+    "date": "2026-04-11",
+    "steps": 9262,
+    "sleep": 7.9,
+    "calories": 2783.0,
+    "mood": 6
+  },
+  {
+    "date": "2026-04-12",
+    "steps": 13026,
+    "sleep": 8.9,
+    "calories": 1807.0,
+    "mood": 9
+  },
+  {
+    "date": "2026-04-13",
+    "steps": 10515,
+    "sleep": 4.4,
+    "calories": 3360.0,
+    "mood": 5
+  },
+  {
+    "date": "2026-04-14",
+    "steps": 4048,
+    "sleep": 6.8,
+    "calories": 2386.0,
+    "mood": 8
+  },
+  {
+    "date": "2026-04-15",
+    "steps": 7840,
+    "sleep": 5.6,
+    "calories": 3205.0,
+    "mood": 2
+  },
+  {
+    "date": "2026-04-16",
+    "steps": 3390,
+    "sleep": 6.8,
+    "calories": 2682.0,
+    "mood": 5
+  }
+]

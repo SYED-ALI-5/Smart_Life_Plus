@@ -1,0 +1,73 @@
+{
+  "greeting": [
+    "hi", "hello", "hey", "hi there", "hello there", "hey there",
+    "good morning", "good afternoon", "good evening", "good night",
+    "greetings", "wassup", "what's up", "whats up", "sup",
+    "hi bot", "hello bot", "hey assistant", "good day", "morning",
+    "salam", "asalam o alaikum", "peace", "hiya", "hiyo",
+    "ello", "hiyaa", "heya", "hi folks", "hi everyone"
+  ],
+  "data_entry": [
+    "add steps", "log steps", "record steps", "entered steps",
+    "add my steps", "log my steps", "record my steps", "I walked steps",
+    "add sleep", "log sleep", "record sleep", "entered sleep", "I slept",
+    "add my sleep", "log my sleep", "record my sleep",
+    "add calories", "log calories", "record calories", "entered calories", "I ate",
+    "add my calories", "log my calories", "record my calories",
+    "add mood", "log mood", "record mood", "entered mood", "I feel",
+    "add my mood", "log my mood", "record my mood",
+    "log today", "record today", "add today's data", "save today",
+    "update my steps", "update my sleep", "update my calories", "update my mood",
+    "track my steps", "track my sleep", "track my calories", "track my mood",
+    "input steps", "input sleep", "input calories", "input mood",
+    "I walked 8000 steps", "I slept 7 hours", "I ate 2000 calories", "I feel 4",
+    "my steps is 5000", "my sleep is 6", "my calories is 1500", "my mood is 3"
+  ],
+  "ask_prediction": [
+    "predict", "prediction", "predict my", "show prediction",
+    "predict my steps", "predict steps", "predict tomorrow steps",
+    "predict my sleep", "predict sleep", "predict tomorrow sleep",
+    "predict my calories", "predict calories", "predict tomorrow calories",
+    "predict my mood", "predict mood", "predict tomorrow mood",
+    "forecast", "forecast my", "show forecast",
+    "forecast my steps", "forecast steps", "forecast tomorrow steps",
+    "forecast my sleep", "forecast sleep", "forecast tomorrow sleep",
+    "future", "future prediction", "future steps", "future sleep",
+    "what will my steps be", "what will I walk", "steps tomorrow",
+    "how many steps tomorrow", "how will I sleep", "sleep prediction",
+    "tomorrow steps", "tomorrow sleep", "next week steps", "next week sleep",
+    "show my future", "predict future", "future trend", "trend prediction",
+    "next day prediction", "next week prediction", "7 day forecast",
+    "weekly forecast steps", "weekly forecast", "week prediction"
+  ],
+  "ask_insight": [
+    "insight", "insights", "show insight", "give insight",
+    "analyze", "analysis", "show analysis", "give analysis",
+    "trend", "trends", "show trend", "show trends",
+    "pattern", "patterns", "show pattern", "show patterns",
+    "summary", "summarize", "give summary", "show summary",
+    "statistics", "stats", "show stats", "give statistics",
+    "report", "give report", "health report",
+    "how am I doing", "how am I", "my health status",
+    "weekly summary", "monthly summary", "daily summary",
+    "compare", "compare my", "compare with last week",
+    "health trends", "wellness trends", "activity trends",
+    "progress", "show progress", "my progress",
+    "history", "show history", "my history",
+    "overview", "give overview", "health overview"
+  ],
+  "help": [
+    "help", "help me", "help please", "need help",
+    "how to", "how to use", "how does it work",
+    "what can you do", "what can you help with", "features",
+    "commands", "list commands", "show commands",
+    "guide", "user guide", "guide me",
+    "instructions", "how it works", "explain",
+    "tips", "help tips", "usage tips",
+    "capabilities", "what can i ask", "what can i do"
+  ],
+  "unknown": [
+    "xyz", "random text", "foo bar", "testing",
+    "asdf", "qwerty", "123456", "nonsense"
+  ]
+}
